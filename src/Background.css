@@ -1,0 +1,26 @@
+/* Background.css */
+.fluid {
+  position: fixed; /* stay on viewport */
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle at 30% 30%, #8a2be2, transparent 70%);
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: -1;
+  pointer-events: none; /* allow clicks through */
+  transition: transform 0.2s ease-out;
+}
+
+.fluid:nth-child(2) {
+  background: radial-gradient(circle at 70% 70%, #a64ca6, transparent 70%);
+  width: 500px;
+  height: 500px;
+}
+
+.fluid:nth-child(3) {
+  background: radial-gradient(circle at 50% 50%, #c080ff, transparent 70%);
+  width: 350px;
+  height: 350px;
+}
