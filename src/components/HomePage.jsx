@@ -1,5 +1,7 @@
 import { useState, useEffect } from 'react';
 import VulnerabilityTabs from './Tabs/VulnerabilityTabs';
+import XssUnsafe from './IDE_Template/XssUnsafe';
+import XssSafe from './IDE_Template/XssSafe';
 
 const HomePage = () => {
     const fullText = "Hi there! Welcome to Secure Code Web where you can practice and experience secure coding of different attack simulations.";
@@ -26,6 +28,14 @@ const HomePage = () => {
       <p>{displayedText}<span className="cursor">|</span></p>
 
       <VulnerabilityTabs activeTab={activeTab} onChange={setActiveTab} />
+      <div style={{display: 'flex', padding: '2rem', flexDirection: 'column' }}>
+        <div>
+          <XssUnsafe />
+        </div>
+        <div>
+          <XssSafe />
+        </div>
+      </div>
     </div>
   );
 };
